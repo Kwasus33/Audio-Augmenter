@@ -1,0 +1,13 @@
+[package]
+name = "augmentation"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pyo3 = { version = "0.28.3", features = ["extension-module"] }
+rand = "0.10.1"
+rayon = "1.12.0"
+
+[lib]
+path = "augmentation.rs"
+crate-type = ["cdylib"]
